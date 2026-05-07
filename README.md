@@ -15,7 +15,7 @@ Die Bachelorstudienrichtung Digital Supply Chain Management (DSC) an der Fachhoc
 | **Semestergebühren** | CHF 960 (CH/FL) |
 | **Studienstart** | September (KW 38) |
 | **Akkreditierung** | CIPS (Chartered Institute of Procurement & Supply) |
-| **Integrierte Zertifizierungen** | CIPS-Diploma, Lean Six Sigma Green Belt |
+| **Möglichkeiten zusätzliche Zertifizierungen** | Lean Six Sigma Green Belt, Microsoft Excel, IREB Foundation, SAP, UiPath, IPMA Level D, Scrum Master, MCIPS Status nach Abschluss (Bedingungen www.cips.org gelten)  |
 
 ## Karriere und Gehalt
 
